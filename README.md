@@ -1,0 +1,7 @@
+# Forgot Your Password Again?
+
+[![make.fun · u-jackxyz72-forgot-your-password-again-the-one-line-99715355](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355.svg)](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-forgot-your-password-again-the-one-line-99715355) [![rank](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/Chi1111111/makefun-forgot-password-1229/rank.svg)](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-forgot-your-password-again-the-one-line-99715355) [![reward](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/Chi1111111/makefun-forgot-password-1229/reward.svg)](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
+
+A one-line make.fun entry: a login-screen excuse that blames a cat's birthday for crowding out a 2 a.m. symbol-soup password.
+
+Run it with `MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts` (126 characters, within the 140 limit). It prints the line and writes exactly that one line to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`).
